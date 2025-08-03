@@ -1,0 +1,128 @@
+# Premier League Prediction Model Configuration
+
+# Data Sources
+data_sources:
+  premier_league_api: "https://api.football-data.org/v2"
+  alternative_sources:
+    - "https://www.transfermarkt.com"
+    - "https://www.whoscored.com"
+  
+# Data Collection Settings
+data_collection:
+  seasons_to_collect: [2020, 2021, 2022, 2023, 2024]
+  update_frequency: "weekly"
+  max_retries: 3
+  delay_between_requests: 1.0
+
+# Feature Engineering
+feature_engineering:
+  rolling_windows: [3, 5, 10, 20]
+  features_to_create:
+    - team_form
+    - head_to_head
+    - home_away_performance
+    - goal_scoring_trends
+    - defensive_performance
+    - recent_matches
+    - seasonal_performance
+    - player_availability
+  
+  # Advanced features
+  advanced_features:
+    - momentum_score
+    - fatigue_factor
+    - weather_impact
+    - referee_bias
+    - injury_impact
+
+# Model Configuration
+models:
+  ensemble_methods:
+    - xgboost
+    - lightgbm
+    - random_forest
+    - logistic_regression
+  
+  xgboost_params:
+    max_depth: 6
+    learning_rate: 0.1
+    n_estimators: 100
+    subsample: 0.8
+    colsample_bytree: 0.8
+  
+  lightgbm_params:
+    num_leaves: 31
+    learning_rate: 0.1
+    n_estimators: 100
+    feature_fraction: 0.8
+  
+  random_forest_params:
+    n_estimators: 100
+    max_depth: 10
+    min_samples_split: 5
+    min_samples_leaf: 2
+
+# Training Settings
+training:
+  test_size: 0.2
+  validation_size: 0.1
+  cross_validation_folds: 5
+  random_state: 42
+  
+  # Feature selection
+  feature_selection:
+    method: "mutual_info"
+    top_k_features: 50
+  
+  # Hyperparameter tuning
+  hyperparameter_tuning:
+    method: "grid_search"
+    cv_folds: 3
+
+# Prediction Settings
+prediction:
+  confidence_threshold: 0.6
+  ensemble_weighting:
+    xgboost: 0.4
+    lightgbm: 0.4
+    random_forest: 0.2
+  
+  output_format:
+    include_confidence: true
+    include_probabilities: true
+    include_feature_importance: true
+
+# Performance Tracking
+performance_tracking:
+  metrics:
+    - accuracy
+    - precision
+    - recall
+    - f1_score
+    - roc_auc
+    - log_loss
+  
+  tracking_frequency: "weekly"
+  save_predictions: true
+  save_model_performance: true
+
+# Scheduling
+scheduling:
+  data_collection_day: "monday"
+  training_day: "wednesday"
+  prediction_day: "thursday"
+  analysis_day: "friday"
+  
+  time_settings:
+    data_collection_time: "09:00"
+    training_time: "10:00"
+    prediction_time: "11:00"
+    analysis_time: "14:00"
+
+# File Paths
+paths:
+  data_raw: "data/raw"
+  data_processed: "data/processed"
+  models: "data/models"
+  logs: "logs"
+  results: "results" 

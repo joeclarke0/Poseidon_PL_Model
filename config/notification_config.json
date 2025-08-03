@@ -1,0 +1,20 @@
+{
+  "enabled": true,
+  "email": {
+    "enabled": false,
+    "smtp_server": "smtp.gmail.com",
+    "smtp_port": 587,
+    "username": "your-email@gmail.com",
+    "password": "your-app-password",
+    "recipients": ["your-email@gmail.com"]
+  },
+  "slack": {
+    "enabled": false,
+    "webhook_url": "https://hooks.slack.com/services/YOUR/WEBHOOK/URL"
+  },
+  "notifications": {
+    "fixture_changes": true,
+    "prediction_updates": true,
+    "system_status": true
+  }
+} 
