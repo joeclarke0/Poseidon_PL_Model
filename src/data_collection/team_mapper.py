@@ -108,15 +108,15 @@ class TeamMapper:
             9: 'Everton',
             10: 'Fulham',
             11: 'Liverpool',
-            12: 'Luton Town',
+            12: 'Leeds',
             13: 'Manchester City',
             14: 'Manchester United',
             15: 'Newcastle United',
-            16: 'Nottingham Forest',
-            17: 'Sheffield United',
-            18: 'Tottenham Hotspur',
-            19: 'West Ham United',
-            20: 'Wolverhampton Wanderers'
+            16: 'Nott\'m Forest',
+            17: 'Sunderland',
+            18: 'Spurs',
+            19: 'West Ham',
+            20: 'Wolves'
         }
     
     def load_cached_mapping(self) -> Dict[int, str]:

@@ -91,7 +91,7 @@ class FixtureUpdater:
     
     def _load_static_fixtures(self) -> pd.DataFrame:
         """Load static fallback fixtures"""
-        # Static fixtures for Game Week 1 (2025/26 season)
+        # Static fixtures for Game Week 1 (2025/26 season) - Complete 10 matches
         static_fixtures = [
             {
                 'team_h': 11, 'team_a': 3, 'event': 1,
@@ -109,14 +109,29 @@ class FixtureUpdater:
                 'finished': False, 'team_h_difficulty': 3, 'team_a_difficulty': 3
             },
             {
-                'team_h': 7, 'team_a': 8, 'event': 1,
-                'kickoff_time': '2025-08-17T14:00:00Z',
+                'team_h': 19, 'team_a': 17, 'event': 1,
+                'kickoff_time': '2025-08-16T15:00:00Z',
+                'finished': False, 'team_h_difficulty': 3, 'team_a_difficulty': 4
+            },
+            {
+                'team_h': 6, 'team_a': 18, 'event': 1,
+                'kickoff_time': '2025-08-16T15:00:00Z',
+                'finished': False, 'team_h_difficulty': 4, 'team_a_difficulty': 2
+            },
+            {
+                'team_h': 13, 'team_a': 20, 'event': 1,
+                'kickoff_time': '2025-08-16T16:30:00Z',
                 'finished': False, 'team_h_difficulty': 2, 'team_a_difficulty': 4
             },
             {
-                'team_h': 16, 'team_a': 4, 'event': 1,
+                'team_h': 4, 'team_a': 16, 'event': 1,
                 'kickoff_time': '2025-08-17T14:00:00Z',
                 'finished': False, 'team_h_difficulty': 3, 'team_a_difficulty': 3
+            },
+            {
+                'team_h': 7, 'team_a': 8, 'event': 1,
+                'kickoff_time': '2025-08-17T14:00:00Z',
+                'finished': False, 'team_h_difficulty': 2, 'team_a_difficulty': 4
             },
             {
                 'team_h': 14, 'team_a': 1, 'event': 1,
