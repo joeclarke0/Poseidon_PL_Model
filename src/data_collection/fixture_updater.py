@@ -91,57 +91,57 @@ class FixtureUpdater:
     
     def _load_static_fixtures(self) -> pd.DataFrame:
         """Load static fallback fixtures"""
-        # Static fixtures for Game Week 1 (2025/26 season) - Complete 10 matches
+        # Static fixtures for Game Week 2 (2025/26 season) - Complete 10 matches
         static_fixtures = [
             {
-                'team_h': 11, 'team_a': 3, 'event': 1,
-                'kickoff_time': '2025-08-15T20:00:00Z',
-                'finished': False, 'team_h_difficulty': 2, 'team_a_difficulty': 4
-            },
-            {
-                'team_h': 2, 'team_a': 15, 'event': 1,
-                'kickoff_time': '2025-08-16T12:30:00Z',
-                'finished': False, 'team_h_difficulty': 3, 'team_a_difficulty': 3
-            },
-            {
-                'team_h': 5, 'team_a': 10, 'event': 1,
-                'kickoff_time': '2025-08-16T15:00:00Z',
-                'finished': False, 'team_h_difficulty': 3, 'team_a_difficulty': 3
-            },
-            {
-                'team_h': 19, 'team_a': 17, 'event': 1,
-                'kickoff_time': '2025-08-16T15:00:00Z',
-                'finished': False, 'team_h_difficulty': 3, 'team_a_difficulty': 4
-            },
-            {
-                'team_h': 6, 'team_a': 18, 'event': 1,
-                'kickoff_time': '2025-08-16T15:00:00Z',
-                'finished': False, 'team_h_difficulty': 4, 'team_a_difficulty': 2
-            },
-            {
-                'team_h': 13, 'team_a': 20, 'event': 1,
-                'kickoff_time': '2025-08-16T16:30:00Z',
-                'finished': False, 'team_h_difficulty': 2, 'team_a_difficulty': 4
-            },
-            {
-                'team_h': 4, 'team_a': 16, 'event': 1,
-                'kickoff_time': '2025-08-17T14:00:00Z',
-                'finished': False, 'team_h_difficulty': 3, 'team_a_difficulty': 3
-            },
-            {
-                'team_h': 7, 'team_a': 8, 'event': 1,
-                'kickoff_time': '2025-08-17T14:00:00Z',
-                'finished': False, 'team_h_difficulty': 2, 'team_a_difficulty': 4
-            },
-            {
-                'team_h': 14, 'team_a': 1, 'event': 1,
-                'kickoff_time': '2025-08-17T16:30:00Z',
+                'team_h': 19, 'team_a': 7, 'event': 2,
+                'kickoff_time': '2025-08-22T20:00:00Z',
                 'finished': False, 'team_h_difficulty': 3, 'team_a_difficulty': 2
             },
             {
-                'team_h': 12, 'team_a': 9, 'event': 1,
-                'kickoff_time': '2025-08-18T20:00:00Z',
+                'team_h': 13, 'team_a': 18, 'event': 2,
+                'kickoff_time': '2025-08-23T12:30:00Z',
+                'finished': False, 'team_h_difficulty': 2, 'team_a_difficulty': 3
+            },
+            {
+                'team_h': 3, 'team_a': 20, 'event': 2,
+                'kickoff_time': '2025-08-23T15:00:00Z',
                 'finished': False, 'team_h_difficulty': 4, 'team_a_difficulty': 3
+            },
+            {
+                'team_h': 4, 'team_a': 2, 'event': 2,
+                'kickoff_time': '2025-08-23T15:00:00Z',
+                'finished': False, 'team_h_difficulty': 3, 'team_a_difficulty': 3
+            },
+            {
+                'team_h': 6, 'team_a': 17, 'event': 2,
+                'kickoff_time': '2025-08-23T15:00:00Z',
+                'finished': False, 'team_h_difficulty': 3, 'team_a_difficulty': 4
+            },
+            {
+                'team_h': 1, 'team_a': 12, 'event': 2,
+                'kickoff_time': '2025-08-23T17:30:00Z',
+                'finished': False, 'team_h_difficulty': 2, 'team_a_difficulty': 4
+            },
+            {
+                'team_h': 8, 'team_a': 16, 'event': 2,
+                'kickoff_time': '2025-08-24T14:00:00Z',
+                'finished': False, 'team_h_difficulty': 3, 'team_a_difficulty': 3
+            },
+            {
+                'team_h': 9, 'team_a': 5, 'event': 2,
+                'kickoff_time': '2025-08-24T14:00:00Z',
+                'finished': False, 'team_h_difficulty': 4, 'team_a_difficulty': 3
+            },
+            {
+                'team_h': 10, 'team_a': 14, 'event': 2,
+                'kickoff_time': '2025-08-24T16:30:00Z',
+                'finished': False, 'team_h_difficulty': 4, 'team_a_difficulty': 2
+            },
+            {
+                'team_h': 15, 'team_a': 11, 'event': 2,
+                'kickoff_time': '2025-08-25T20:00:00Z',
+                'finished': False, 'team_h_difficulty': 3, 'team_a_difficulty': 2
             }
         ]
         

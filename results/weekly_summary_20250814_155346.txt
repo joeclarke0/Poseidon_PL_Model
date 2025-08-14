@@ -1,0 +1,24 @@
+================================================================================
+🏆 PREMIER LEAGUE PREDICTION SYSTEM - WEEKLY SUMMARY
+================================================================================
+
+📅 Generated: 2025-08-14 15:53:46
+📊 Workflow Status: COMPLETED
+
+🎯 TRAINING RESULTS
+----------------------------------------
+⚠️  Training results not available
+
+🎯 PREDICTION RESULTS
+----------------------------------------
+✅ Predictions generated successfully
+📊 Number of matches predicted: 10
+
+📋 FORMATTING RESULTS
+----------------------------------------
+✅ Predictions formatted successfully
+📄 Formatted report: results/gameweek_2/COMPREHENSIVE_REPORT_GAMEWEEK2.txt
+
+================================================================================
+🏆 Weekly workflow completed successfully!
+================================================================================

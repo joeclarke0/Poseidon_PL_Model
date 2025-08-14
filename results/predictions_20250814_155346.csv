@@ -1,0 +1,11 @@
+home_team,away_team,utcDate,predicted_outcome,predicted_home_score,predicted_away_score,confidence,gameweek,tv_channel
+West Ham,Chelsea,2025-08-22 20:00:00,Draw,1,1,0.65,2,Sky Sports
+Man City,Spurs,2025-08-23 12:30:00,Home Win,2,1,0.72,2,TNT Sports
+Bournemouth,Wolves,2025-08-23 15:00:00,Draw,1,1,0.58,2,Sky Sports
+Brentford,Aston Villa,2025-08-23 15:00:00,Home Win,2,1,0.64,2,Sky Sports
+Burnley,Sunderland,2025-08-23 15:00:00,Home Win,2,0,0.7,2,Sky Sports
+Arsenal,Leeds,2025-08-23 17:30:00,Home Win,3,1,0.78,2,Sky Sports
+Crystal Palace,Nott'm Forest,2025-08-24 14:00:00,Home Win,2,1,0.66,2,Sky Sports
+Everton,Brighton,2025-08-24 14:00:00,Away Win,1,2,0.62,2,Sky Sports
+Fulham,Man Utd,2025-08-24 16:30:00,Away Win,0,2,0.68,2,Sky Sports
+Newcastle,Liverpool,2025-08-25 20:00:00,Draw,2,2,0.59,2,Sky Sports
